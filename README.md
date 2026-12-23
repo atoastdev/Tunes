@@ -17,7 +17,13 @@ Two small, clean music players for Linux that use [mpv](https://mpv.io) as the e
 - **YouTube Music import:** paste a playlist link and it downloads every track as MP3 with metadata and cover art, with a progress bar, elapsed time and a live log. yt-dlp and ffmpeg run in the background.
 - Create playlists and add songs from inside the app.
 - Keyboard: `Space` pauses, `←` and `→` skip 5 seconds.
-
+- Spotify Importing via SpotDL.
+- Album importing.
+- Full library of all of your songs.
+- Genre stacks are playlists of a certain genre.
+- Automatic lyric syncing used lcrlib (full tutorial for lyrics in lyrics.txt)
+- Lots of bug fixed in tunesenhanced. Full offline play.
+- install all dependencies from the settings menu. 
 TunesEnhanced also has:
 
 - Dark and light themes, five accent colours, and two tile sizes.
