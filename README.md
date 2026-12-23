@@ -79,4 +79,4 @@ The app starts mpv with an IPC socket and sends it JSON commands (play, seek, sh
 
 ## Status
 
-TunesEnhanced is v1 alpha, so expect rough edges. Bug reports are welcome.
+TunesEnhanced is v2.0.02 beta, so expect rough edges. Bug reports are welcome.
