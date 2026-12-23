@@ -4,8 +4,8 @@ Two small, clean music players for Linux that use [mpv](https://mpv.io) as the e
 
 | App | What it is |
 | --- | --- |
-| **SimpleTunes** | The minimal version. Plain, fast, clean. |
-| **TunesEnhanced** `v1 alpha` | The same features with a modern look: sidebar, rounded cards, light and dark themes, accent colours, and a settings page that can install missing dependencies. |
+| **SimpleTunes** `deprecated`| The minimal version. Plain, fast, clean. |
+| **TunesEnhanced** `v2.0.02` | The same features with a modern look: sidebar, rounded cards, light and dark themes, accent colours, and a settings page that can install missing dependencies. |
 
 ## Features
 
@@ -26,8 +26,8 @@ TunesEnhanced also has:
 ## Install
 
 ```bash
-git clone https://github.com/<your-username>/TunesApp.git
-cd TunesApp
+git clone https://github.com/atoasdev/TunesApp.git
+cd Tunes/TunesApp
 chmod +x install.sh
 ./install.sh
 ```
@@ -37,7 +37,7 @@ The script:
 1. installs mpv, ffmpeg, Python Tk, curl and unzip with pacman, dnf or apt (asks for sudo),
 2. downloads yt-dlp to `~/.local/bin` and installs deno,
 3. installs PyInstaller into `~/TunesApp/.venv` if you don't already have it,
-4. compiles both apps into `~/TunesApp/`,
+4. compiles into `~/Tunes/TunesApp/`,
 5. creates app menu and desktop shortcuts.
 
 Options: `./install.sh --skip-deps` skips step 1 and 2, and `./install.sh --uninstall` removes the binaries and shortcuts (your music and settings are kept).
@@ -45,7 +45,7 @@ Options: `./install.sh --skip-deps` skips step 1 and 2, and `./install.sh --unin
 ### Run without installing
 
 ```bash
-python3 tunesenhanced.py   # or simpletunes.py
+python3 tunesenhanced_v2.0.02-beta-hotfix.py   # or simpletunes.py
 ```
 
 You need Python 3 with Tk, mpv and ffmpeg. YouTube import also needs yt-dlp and deno.
